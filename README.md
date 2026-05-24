@@ -1,1 +1,1 @@
-# React-FastAPI-App
+Simple, one page finance tracker with FastAPI and React.
